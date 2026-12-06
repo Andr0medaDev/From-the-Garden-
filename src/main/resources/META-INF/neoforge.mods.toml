@@ -1,0 +1,23 @@
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+
+[[mods]] #mandatory
+modId="from_the_garden" #mandatory
+version="1.0-1.21.1" #mandatory
+displayName="From The Garden!" #mandatory
+description='''A gardening mod centered around being cozy, fun, and survival friendly!'''
+
+
+[[dependencies.ender_goblin]] #optional
+modId="neoforge" #mandatory
+type="required" #mandatory
+versionRange="[21.1.219,)" #mandatory
+ordering="NONE"
+side="BOTH"
+[[dependencies.ender_goblin]]
+modId="minecraft"
+type="required"
+versionRange="1.21.1"
+ordering="NONE"
+side="BOTH"

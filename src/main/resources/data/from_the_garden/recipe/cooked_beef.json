@@ -1,0 +1,9 @@
+{
+  "type": "from_the_garden:stove",
+  "ingredient": {
+    "item": "minecraft:raw_beef"
+  },
+  "result": {
+    "id": "minecraft:cooked_beef"
+  }
+}

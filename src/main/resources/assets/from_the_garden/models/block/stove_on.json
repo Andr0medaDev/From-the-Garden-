@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "from_the_garden:block/stove_front_on",
+    "side": "from_the_garden:block/stove_side",
+    "top": "from_the_garden:block/stove_top",
+    "bottom": "from_the_garden:block/stove_bottom"
+  }
+}
