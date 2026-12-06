@@ -17,7 +17,6 @@ import top.andro.from_the_garden.init.ModRecipes;
 public record StoveRecipe(/*NonNullList<Ingredient> ingredients*/ Ingredient inputItem, ItemStack output) implements Recipe<StoveRecipeInput> {
     @Override
     public NonNullList<Ingredient> getIngredients() {
-        //return this.ingredients;
         NonNullList<Ingredient> list = NonNullList.create();
         list.add(inputItem);
         return list;
@@ -28,13 +27,6 @@ public record StoveRecipe(/*NonNullList<Ingredient> ingredients*/ Ingredient inp
         if(level.isClientSide()) {
             return false;
         }
-
-        /*for (int i = 0; i < ingredients.size(); i++) {
-            if (!ingredients.get(i).test(input.getItem(i))) {
-                return false;
-            }
-        }
-        return true;*/
         return inputItem.test(stoveRecipeInput.getItem(0));
     }
 
